@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.pyc
+.env
+*.db
+uploads/
+
+*.db-shm
+*.db-wal
+instance/
+logs/
+
+*.db-shm
+*.db-wal
+instance/
+logs/

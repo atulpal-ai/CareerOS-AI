@@ -1,0 +1,14 @@
+services:
+  careeros:
+    build: .
+    ports: ["5000:5000"]
+    env_file: .env
+    volumes:
+      - careeros_data:/app/database
+      - careeros_uploads:/app/uploads
+      - careeros_logs:/app/logs
+    restart: unless-stopped
+volumes:
+  careeros_data:
+  careeros_uploads:
+  careeros_logs:
